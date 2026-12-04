@@ -1,2 +1,2 @@
 # SOFTENG_CW
-Software Engenring Coursework
+Software Engenring Coursework | Group 6D
