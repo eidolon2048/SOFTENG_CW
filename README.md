@@ -10,7 +10,7 @@ Built by **Group 6D** for *Software Engineering Theory and Practice (M30819)*, 2
 |---|---|---|
 | Min Paing Soe | Team Leader | UP2551595 |
 | Min Thway Khant | Developer | add |
-| Roma | Developer | add |
+| Roma | Developer | UP2556660 |
 | Ayush Tainwala | Developer | add |
 | Edward | Developer | add |
 
