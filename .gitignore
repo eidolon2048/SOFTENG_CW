@@ -1,1 +1,35 @@
+# Secrets
+.env
 
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data – real NSS files are uploaded through the app, not stored in the repo
+*.xlsx
+*.csv
+!tests/sample_nss.xlsx
+
+# Database files and dumps
+*.db
+*.sqlite3
+*.sql.gz
+pgdata/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
