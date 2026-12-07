@@ -12,7 +12,7 @@ Built by **Group 6D** for *Software Engineering Theory and Practice (M30819)*, 2
 | Min Thway Khant | Developer | UP2549778 |
 | Roma | Developer | UP2556660 |
 | Ayush Tainwala | Developer | UP2620483 |
-| Edward | Developer | add |
+| Edward | Developer | UP2518066 |
 
 ## What it does
 
